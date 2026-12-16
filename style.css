@@ -1,0 +1,478 @@
+html, body{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: "Brygada 1918", Arial, sans-serif;
+    background-color: #FDF8F0;
+    color: #2D3142;
+}
+
+/* ============================================
+   ВЕРХНЯЯ РОЗОВАЯ ПОЛОСКА
+   ============================================ */
+.top-bar{
+    background-color: #F6E9E9;
+    padding: 6px 120px;  /* ← было 240px */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.top-link{
+    color: #2E7D32;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Brygada 1918", sans-serif;
+}
+
+.top-link:hover{
+    text-decoration: underline;
+}
+
+/* ============================================
+   ХЕДЕР
+   ============================================ */
+.header{
+    display: flex;
+    padding: 20px 120px 0px 120px;  /* ← было 240px */
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.logo-block{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 460px;
+    margin-top: -60px;
+    margin-left: 60px;
+}
+
+.logo-block img{
+    width: 440px;   /* ← было 520px */
+    height: 280px;  /* ← было 317px */
+    object-fit: contain;
+}
+
+.badge{
+    display: inline-block;
+    background-color: #FAD6E8;
+    color: #6B4E71;
+    padding: 6px 16px;  /* ← было 8px 20px */
+    border-radius: 8px;
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 12px;    /* ← было 14px */
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: fit-content;
+}
+.logo{
+    width: 320px;   /* ← было 420px */
+    height: 180px;  /* ← было 214px */
+    object-fit: contain;
+}
+
+.description-block{
+    padding-top: 20px;  /* ← было 50px */
+    width: 380px;       /* ← добавила фиксированную ширину */
+    margin-right: 60px;
+}
+
+.description-block p{
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 18px;    /* ← было 25px */
+    font-weight: 400;
+    line-height: 1.4;
+    color: #2D3142;
+    margin: 0 0 20px 0;  /* ← исправила: было 40 без px */
+}
+
+.button-create{
+    display: inline-block;
+    background-color: #D5E8D4;
+    color: #134013;
+    padding: 10px 24px;  /* ← было 14px 32px */
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 16px;     /* ← было 18px */
+    font-weight: 400;
+    border: none;                              /* ← УБРАЛА рамку */
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.3s;
+}
+
+.button-create:hover{
+    background-color: #B8D4B0;
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   ГЛАВНАЯ СЕКЦИЯ
+   ============================================ */
+.main{
+    padding: 0px 120px 0px 120px;  /* ← было 240px */
+    position: relative;
+}
+
+.welcome{
+    padding-top: 20px;  /* ← было 40px */
+}
+
+.center-section{
+    position: relative;
+    width: 100%;
+    height: 450px;  /* ← было 600px */
+}
+
+/* ============================================
+   ЩЕНОК (ЦЕНТР)
+   ============================================ */
+.puppy{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;   /* ← было 350px */
+    height: 350px;  /* ← было 350px */
+    z-index: 2;
+}
+
+.puppy img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ============================================
+   РАЗДЕЛЫ
+   ============================================ */
+.section-item{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;            /* курсор-рука при наведении */
+    transition: transform 0.3s ease;
+    gap: 10px;  /* ← было 12px */
+    z-index: 3;
+}
+/* Эффект при наведении */
+.section-item:hover{
+    transform: scale(1.08);
+}
+/* Текст подписи */
+.section-item span{
+    font-family: "Brygada 1918", sans-serif;
+}
+.section-item img{
+    width: 80px;   /* ← было 100px */
+    height: 80px;  /* ← было 100px */
+    object-fit: contain;
+}
+/* Увеличили Дневник питания */
+.section-diary img{
+    width: 160px;
+    height: 160px;
+}
+
+/* Увеличили Карточку хвостика */
+.section-card img{
+    width: 120px;
+    height: 120px;
+}
+
+/* Увеличили Напоминания */
+.section-reminders img{
+    width: 100px;
+    height: 100px;
+}
+.section-item span{
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 16px;  /* ← было 18px */
+    font-weight: 500;
+    color: #2D3142;
+}
+.section-diary span{
+    position: relative;
+    top: -35px;       /* подтянуть выше */
+    left: 0;         /* по центру */
+}
+
+/* ===== КАРТОЧКА ХВОСТИКА — текст левее ===== */
+.section-card span{
+    position: relative;
+    top: -35px;       /* чуть выше */
+    left: 20px;      /* сдвинуть влево */
+}
+.section-calendar{
+    top: 20px;   /* ← было 80px */
+    left: 170px;  /* ← было 100px */
+}
+
+.section-diary{
+    bottom: 110px;  /* ← было 80px */
+    left: 190px;   /* ← было 150px */
+}
+
+.section-card{
+    top: -60px;    /* ← было 60px */
+    right: 190px;  /* ← было 100px */
+}
+
+.section-reminders{
+    bottom: 160px;  /* ← было 100px */
+    right: 220px;  /* ← было 150px */
+}
+
+/* ============================================
+   СТРЕЛКИ
+   ============================================ */
+.arrow{
+    position: absolute;
+    width: 70px;   /* ← было 150px */
+    height: auto;
+    z-index: 1;
+}
+
+.arrow-left-top{
+    top: 80px;   /* ← было 150px */
+    left: 310px;  /* ← было 280px */
+}
+
+.arrow-left-bottom{
+    bottom: 200px;  /* ← было 150px */
+    left: 330px;    /* ← было 320px */
+}
+
+.arrow-right-top{
+    top: 20px;    /* ← было 130px */
+    right: 320px;  /* ← было 280px */
+}
+
+.arrow-right-bottom{
+    bottom: 250px;  /* ← было 170px */
+    right: 340px;   /* ← было 320px */
+}
+
+/* ============================================
+   ПОДКЛЮЧЕНИЕ ШРИФТОВ
+   ============================================ */
+@font-face {
+    font-family: "Dancing Script";
+    src: url("../fonts/DancingScript-Regular.ttf");  /* ← исправила font на fonts */
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Dancing Script";
+    src: url("../fonts/DancingScript-Bold.ttf");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Brygada 1918";
+    src: url("../fonts/Brygada1918-Regular.ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Brygada 1918";
+    src: url("../fonts/Brygada1918-Medium.ttf");  /* ← исправила font на fonts */
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Brygada 1918";
+    src: url("../fonts/Brygada1918-Bold.ttf");  /* ← исправила font на fonts */
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+/* ============================================
+   РОЗОВЫЕ ОБЛАЧКА СНИЗУ
+   ============================================ */
+.clouds-img{
+    position: fixed;
+    bottom: -100px;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+    pointer-events: none;
+}
+/* ============================================
+   СЕКЦИЯ КАРТОЧКИ ХВОСТИКА
+   ============================================ */
+.card-section {
+    background-color: #FADCF4;  /* ← розовый только здесь */
+    padding: 80px 0px 120px 0px;
+    position: relative;
+    min-height: 700px;
+}
+
+/* Обёртка карточки */
+.pet-card-wrapper {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+}
+
+/* Карточка — растянули шире */
+.pet-card {
+    background-color: #FDF8F0;
+    border-radius: 24px;
+    padding: 0px 60px 20px 60px;
+    width: 700px;  /* было 580px */
+    min-height: 250px;
+    position: relative;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Логотип PetCare */
+.card-logo-img {
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    position: absolute;  /* ← добавили */
+    top: 87px;           /* ← вместо margin-top */
+    left: 90px;
+}
+
+/* Зеленая линия */
+.card-line {
+    position: absolute;
+    top: 50px;
+    right: 60px;
+    width: 180px;
+    height: 2px;
+    background-color: #2E7D32;
+}
+
+/* Рамка для фото */
+.photo-frame {
+    position: absolute;
+    top: 130px;
+    left: 60px;
+    width: 200px;
+    height: 200px;
+    border: 2px solid #2E7D32;
+    border-radius: 8px;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.photo-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.photo-label:hover {
+    background-color: #f5f5f5;
+}
+
+.photo-placeholder {
+    font-size: 48px;
+    color: #ccc;
+    font-weight: 300;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Поля информации */
+.card-info {
+    margin-left: 240px;  /* сдвинули правее */
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-end;  /* выравнивание по правому краю */
+}
+
+.info-label {
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #2E7D32;
+}
+
+/* Редактируемое поле (выглядит как текст, но можно кликнуть и писать) */
+.info-value {
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 16px;
+    color: #666;
+    padding: 8px 12px;
+    border: 1px solid #E8E8E8;
+    border-radius: 8px;
+    background-color: #fff;
+    min-width: 280px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.info-value:focus {
+    border-color: #2E7D32;
+}
+
+.info-value:empty::before {
+    content: attr(data-placeholder);
+    color: #999;
+}
+
+/* Кнопки-косточки (без обводки) */
+.card-buttons {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    margin-left: 280px;
+    justify-content: center;
+}
+
+.bone-button {
+    background: none;
+    border: none;  /* убрали обводку */
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.3s ease;
+}
+
+.bone-button:hover {
+    transform: scale(1.05);
+}
+
+.bone-img {
+    width: 120px;  /* размер косточки с текстом внутри */
+    height: auto;
+    object-fit: contain;
+}

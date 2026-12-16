@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Верхняя розовая полоска -->
+    <div class="top-bar"></div>
+
+    <!-- Хедер с логотипом и описанием -->
+    <header class="header">
+        <div class="logo-block">
+            <img src="img/main_logo.png" alt="PetCare" class="logo">
+        </div>
+        <div class="description-block">
+            <p>Здесь вы можете наблюдать за здоровьем и ростом своего любимого пушистого или не пушистого хвостика</p>
+            <a href="#" class="button-create">Создать карточку</a>
+        </div>
+    </header>
+
+    <!-- Главная секция со щенком и разделами -->
+    <main class="main">
+        <section class="welcome">
+            <div class="center-section">
+                
+                <!-- Календарь -->
+                <a href="calendar.html" class="section-item section-calendar">
+                    <img src="img/calendar.png" alt="Календарь">
+                    <span>Календарь</span>
+                </a>
+                <!-- Стрелка лево-верх -->
+                <img src="img/strelka_left_verh.png" class="arrow arrow-left-top">
+
+                <!-- Щенок (центр) -->
+                <div class="puppy">
+                    <img src="img/dog.png" alt="Щенок">
+                </div>
+
+                <!-- Стрелка право-верх -->
+                <img src="img/strelka_right_verh.png" class="arrow arrow-right-top">
+
+                <!-- Карточка хвостика -->
+                <a href="card.html" class="section-item section-card">
+                    <img src="img/carta_hvostika.png" alt="Карточка хвостика">
+                    <span>Карточка хвостика</span>
+                </a>
+
+                <!-- Стрелка лево-низ -->
+                <img src="img/strelka_left_niz.png" class="arrow arrow-left-bottom">
+
+                <!-- Дневник питания -->
+                <a href="diary.html" class="section-item section-diary">
+                    <img src="img/dnevnik.png" alt="Дневник питания">
+                    <span>Дневник питания</span>
+                </a>
+
+                <!-- Стрелка право-низ -->
+                <img src="img/strelka_right_niz.png" class="arrow arrow-right-bottom">
+
+                <!-- Напоминания -->
+                <a href="reminders.html" class="section-item section-reminders">
+                    <img src="img/napominania.png" alt="Напоминания">
+                    <span>Напоминания</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Розовые облачка внизу -->
+        <div class="clouds">
+            <img src="img/clouds_1.png" alt="" class="clouds-img">
+        </div>
+    </main>
+    <!-- Секция Карточки хвостика -->
+<section id="card" class="card-section">
+    
+    <div class="pet-card-wrapper">
+        <div class="pet-card">
+            
+            <!-- Логотип PetCare -->
+            <img src="img/logo_mini.png" alt="PetCare" class="card-logo-img">
+            
+            <!-- Зеленая линия -->
+            <div class="card-line"></div>
+            
+            <!-- Рамка для фото -->
+            <div class="photo-frame">
+                <input type="file" id="pet-photo" accept="image/*" style="display: none;">
+                <label for="pet-photo" class="photo-label">
+                    <span class="photo-placeholder">+</span>
+                </label>
+            </div>
+            
+            <!-- Поля информации (редактируемый текст) -->
+<div class="card-info">
+    <div class="info-field">
+        <span class="info-value" contenteditable="true" data-placeholder="Имя"></span>
+    </div>
+    <div class="info-field">
+        <span class="info-value" contenteditable="true" data-placeholder="Возраст"></span>
+    </div>
+    <div class="info-field">
+        <span class="info-value" contenteditable="true" data-placeholder="Вид животного"></span>
+    </div>
+    <div class="info-field">
+        <span class="info-value" contenteditable="true" data-placeholder="Порода"></span>
+    </div>
+    <div class="info-field">
+        <span class="info-value" contenteditable="true" data-placeholder="Рост"></span>
+    </div>
+</div>
+            
+            <!-- Кнопки-косточки (без обводки, текст внутри картинки) -->
+            <div class="card-buttons">
+                <button class="bone-button delete-btn">
+                    <img src="img/delete.png" alt="Удалить" class="bone-img">
+                </button>
+                <button class="bone-button save-btn">
+                    <img src="img/download.png" alt="Сохранить" class="bone-img">
+                </button>
+            </div>
+            
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>
